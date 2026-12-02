@@ -6,3 +6,4 @@
   "version_info":"v2.16.0\n1.Solve the problem of historical chart display jumping caused by multi-threaded data reading and writing, and support local time format display",
   "download_url":"https://github.com/studycpp/mybatteryok/releases/download/v2.16.0/mybatteryok_v2.16.0.apk"
 }
+
